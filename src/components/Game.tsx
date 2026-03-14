@@ -665,7 +665,7 @@ const Game: React.FC = () => {
   };
 
   const t = {
-    title: gameState.language === 'zh' ? '新星捕鱼达人' : 'Nova Fishing Master',
+    title: gameState.language === 'zh' ? '捕鱼达人-孔祥李' : 'Fishing Master - Kong Xiangli',
     score: gameState.language === 'zh' ? '捕获' : 'Catch',
     round: gameState.language === 'zh' ? '关卡' : 'Level',
     next: gameState.language === 'zh' ? '下一关' : 'Next Level',
